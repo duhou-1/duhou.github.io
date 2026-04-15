@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>网络安全学习平台</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>🔒 网络安全学习平台</h1>
+            <nav>
+                <ul>
+                    <li><a href="#home">首页</a></li>
+                    <li><a href="#courses">课程</a></li>
+                    <li><a href="#labs">实验</a></li>
+                    <li><a href="#resources">资讯</a></li>
+                    <li><a href="#tools">工具</a></li>
+                    <li><a href="#ctf">CTF</a></li>
+                    <li><a href="#community">社区</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container">
+                <h2>从零基础到黑客大神</h2>
+                <p>30天网络安全入门计划，每天1小时，带你走进网络安全的世界</p>
+                <button class="cta-button">开始学习</button>
+            </div>
+        </section>
+
+        <section id="courses" class="courses">
+            <div class="container">
+                <h2>📚 学习课程</h2>
+                <div class="course-grid">
+                    <div class="course-card">
+                        <h3>🔍 第1周：认识网络安全</h3>
+                        <ul>
+                            <li>网络安全是什么？</li>
+                            <li>常用工具介绍</li>
+                            <li>Kali Linux入门</li>
+                            <li>nmap扫描实战</li>
+                        </ul>
+                        <button class="course-btn">开始学习</button>
+                    </div>
+                    <div class="course-card">
+                        <h3>💉 第2周：Web安全基础</h3>
+                        <ul>
+                            <li>Burp Suite抓包</li>
+                            <li>SQL注入原理</li>
+                            <li>XSS跨站脚本</li>
+                            <li>DVWA实战练习</li>
+                        </ul>
+                        <button class="course-btn">开始学习</button>
+                    </div>
+                    <div class="course-card">
+                        <h3>🎯 第3周：实战演练</h3>
+                        <ul>
+                            <li>CTF比赛入门</li>
+                            <li>密码破解</li>
+                            <li>权限提升</li>
+                            <li>后渗透技术</li>
+                        </ul>
+                        <button class="course-btn">开始学习</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="labs" class="labs">
+            <div class="container">
+                <h2>🧪 在线实验</h2>
+                <div class="lab-grid">
+                    <div class="lab-card">
+                        <h3>端口扫描实验</h3>
+                        <p>学习使用nmap进行网络扫描</p>
+                        <button class="lab-btn">进入实验</button>
+                    </div>
+                    <div class="lab-card">
+                        <h3>SQL注入实验</h3>
+                        <p>在安全环境中练习SQL注入</p>
+                        <button class="lab-btn">进入实验</button>
+                    </div>
+                    <div class="lab-card">
+                        <h3>XSS攻击实验</h3>
+                        <p>了解跨站脚本攻击原理</p>
+                        <button class="lab-btn">进入实验</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="resources" class="resources">
+            <div class="container">
+                <h2>📰 最新安全资讯</h2>
+                <div class="resource-grid">
+                    <div class="resource-section">
+                        <h3>🔔 安全新闻</h3>
+                        <div id="news-section">
+                            
+                            <p>正在加载最新安全资讯...</p>
+                        </div>
+                    </div>
+                    <div class="resource-section">
+                        <h3>📺 推荐教程</h3>
+                        <div id="tutorials-section">
+                            
+                            <p>正在加载推荐教程...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="tools" class="tools">
+            <div class="container">
+                <h2>🛠️ 安全工具</h2>
+                <div class="tools-grid" id="tools-section">
+                    
+            <div class="tool-item">
+                <h4>Nmap</h4>
+                <p>网络扫描工具</p>
+                <p>分类: 扫描工具 | 难度: 初级</p>
+                <a href="https://nmap.org/" target="_blank" class="tool-link">访问官网</a>
+            </div>
+            
+            <div class="tool-item">
+                <h4>Burp Suite</h4>
+                <p>Web安全测试工具</p>
+                <p>分类: Web安全 | 难度: 中级</p>
+                <a href="https://portswigger.net/burp" target="_blank" class="tool-link">访问官网</a>
+            </div>
+            
+            <div class="tool-item">
+                <h4>Metasploit</h4>
+                <p>渗透测试框架</p>
+                <p>分类: 渗透测试 | 难度: 高级</p>
+                <a href="https://www.metasploit.com/" target="_blank" class="tool-link">访问官网</a>
+            </div>
+            
+            <div class="tool-item">
+                <h4>Wireshark</h4>
+                <p>网络协议分析工具</p>
+                <p>分类: 流量分析 | 难度: 中级</p>
+                <a href="https://www.wireshark.org/" target="_blank" class="tool-link">访问官网</a>
+            </div>
+            
+            <div class="tool-item">
+                <h4>John the Ripper</h4>
+                <p>密码破解工具</p>
+                <p>分类: 密码破解 | 难度: 中级</p>
+                <a href="https://www.openwall.com/john/" target="_blank" class="tool-link">访问官网</a>
+            </div>
+            
+                    <p>正在加载安全工具...</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="ctf" class="ctf">
+            <div class="container">
+                <h2>🏆 CTF比赛</h2>
+                <div class="ctf-grid" id="ctf-section">
+                    
+            <div class="ctf-item">
+                <h4><a href="https://www.zerosecurectf.online/" target="_blank">ZeroSecure CTF 2026</a></h4>
+                <p>开始时间: 2026-04-17T05:30:00+00:00</p>
+                <p>持续时间: 1 天 | 形式: Jeopardy</p>
+                <small>信息来源: CTFtime</small>
+            </div>
+            
+            <div class="ctf-item">
+                <h4><a href="https://cpctf.space/" target="_blank">CPCTF 2026</a></h4>
+                <p>开始时间: 2026-04-17T11:00:00+00:00</p>
+                <p>持续时间: 2 天 | 形式: Jeopardy</p>
+                <small>信息来源: CTFtime</small>
+            </div>
+            
+            <div class="ctf-item">
+                <h4><a href="https://ctf.cyber-cit.club/" target="_blank">CTF@CIT 2026</a></h4>
+                <p>开始时间: 2026-04-17T16:00:00+00:00</p>
+                <p>持续时间: 2 天 | 形式: Jeopardy</p>
+                <small>信息来源: CTFtime</small>
+            </div>
+            
+                    <p>正在加载CTF比赛信息...</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="community" class="community">
+            <div class="container">
+                <h2>👥 学习社区</h2>
+                <div class="community-features">
+                    <div class="feature">
+                        <h3>💬 讨论区</h3>
+                        <p>和其他学习者交流心得</p>
+                    </div>
+                    <div class="feature">
+                        <h3>🏆 CTF比赛</h3>
+                        <p>参加网络安全竞赛</p>
+                    </div>
+                    <div class="feature">
+                        <h3>📝 学习笔记</h3>
+                        <p>分享你的学习经验</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 网络安全学习平台. 仅供学习交流使用</p>
+            <p>最后更新: 2026-04-15 19:45:36 未更新</p>
+            <p><a href="#" onclick="runCrawler()">🔄 手动更新数据</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

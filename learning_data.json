@@ -1,0 +1,70 @@
+{
+  "news": [],
+  "tutorials": [],
+  "tools": [
+    {
+      "name": "Nmap",
+      "description": "网络扫描工具",
+      "link": "https://nmap.org/",
+      "category": "扫描工具",
+      "difficulty": "初级"
+    },
+    {
+      "name": "Burp Suite",
+      "description": "Web安全测试工具",
+      "link": "https://portswigger.net/burp",
+      "category": "Web安全",
+      "difficulty": "中级"
+    },
+    {
+      "name": "Metasploit",
+      "description": "渗透测试框架",
+      "link": "https://www.metasploit.com/",
+      "category": "渗透测试",
+      "difficulty": "高级"
+    },
+    {
+      "name": "Wireshark",
+      "description": "网络协议分析工具",
+      "link": "https://www.wireshark.org/",
+      "category": "流量分析",
+      "difficulty": "中级"
+    },
+    {
+      "name": "John the Ripper",
+      "description": "密码破解工具",
+      "link": "https://www.openwall.com/john/",
+      "category": "密码破解",
+      "difficulty": "中级"
+    }
+  ],
+  "ctf_events": [
+    {
+      "title": "ZeroSecure CTF 2026",
+      "link": "https://www.zerosecurectf.online/",
+      "start_time": "2026-04-17T05:30:00+00:00",
+      "duration": 1,
+      "format": "Jeopardy",
+      "source": "CTFtime",
+      "crawl_time": "2026-04-15 19:45:00"
+    },
+    {
+      "title": "CPCTF 2026",
+      "link": "https://cpctf.space/",
+      "start_time": "2026-04-17T11:00:00+00:00",
+      "duration": 2,
+      "format": "Jeopardy",
+      "source": "CTFtime",
+      "crawl_time": "2026-04-15 19:45:00"
+    },
+    {
+      "title": "CTF@CIT 2026",
+      "link": "https://ctf.cyber-cit.club/",
+      "start_time": "2026-04-17T16:00:00+00:00",
+      "duration": 2,
+      "format": "Jeopardy",
+      "source": "CTFtime",
+      "crawl_time": "2026-04-15 19:45:00"
+    }
+  ]
+}
